@@ -15,7 +15,7 @@ categories = ["hardware-support"]
 # Draws PDF pages for files opened in the window. Pure Rust, so nothing extra
 # ships beside the program. `embed-fonts` carries the 14 standard PDF fonts:
 # without them, text in a PDF that does not embed Helvetica or Times is lost.
-hayro = { version = "0.9", default-features = false, features = ["embed-fonts"] }
+hayro = { version = "0.10", default-features = false, features = ["embed-fonts"] }
 # JPEG only for files opened in the window. Pages and servers send PNG.
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
 # Not imported. Listed only for `vendored`, so rusb links a bundled libusb
@@ -24,7 +24,7 @@ libusb1-sys = { version = "0.7", features = ["vendored"] }
 rusb = "0.9"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Devices_DeviceAndDriverInstallation",
     "Win32_Foundation",
     "Win32_Storage_FileSystem",
